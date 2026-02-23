@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fuchs & Hase – Ferienhaus im Frau-Holle-Land</title>
+  <meta name="description" content="Idyllisches Ferienhaus für bis zu 6 Personen in Nentershausen. Haustiere willkommen, umzäunter Garten, Terrasse – ideal für Familien, Wanderer & Hundebesitzer."/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; }
+  </style>
+</head>
+<body class="bg-[#F8F5F0] text-[#3D2B1F] antialiased">
+
+  <!-- Sticky Nav -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-[#2E4F2E]/85 backdrop-blur-md text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="text-2xl font-bold">Fuchs & Hase 🦊🐰</div>
+      <div class="hidden md:flex space-x-8">
+        <a href="#intro" class="hover:text-[#C47F3A]">Willkommen</a>
+        <a href="#haus" class="hover:text-[#C47F3A]">Das Haus</a>
+        <a href="#garten" class="hover:text-[#C47F3A]">Garten & Terrasse</a>
+        <a href="#region" class="hover:text-[#C47F3A]">Die Region</a>
+        <a href="#buchen" class="hover:text-[#C47F3A]">Buchen</a>
+      </div>
+      <button class="md:hidden text-3xl">☰</button>
+    </div>
+  </nav>
+
+  <!-- Intro Hero -->
+  <section id="intro" class="relative h-screen flex items-center justify-center text-white">
+    <div class="absolute inset-0">
+      <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Hilly meadow and forest landscape in Hesse" class="w-full h-full object-cover brightness-75"/>
+    </div>
+    <div class="relative z-10 text-center px-6 max-w-5xl">
+      <h1 class="text-6xl md:text-8xl font-bold mb-6 drop-shadow-2xl">Fuchs & Hase</h1>
+      <p class="text-3xl md:text-5xl mb-8 drop-shadow-lg">Im Herzen des Frau-Holle-Lands</p>
+      <p class="text-xl md:text-2xl max-w-3xl mx-auto mb-12">Ferienhaus für bis zu 6 Personen · Haustiere frei · Ruhig · Natur pur</p>
+      <a href="#buchen" class="inline-block bg-[#C47F3A] text-white font-bold py-6 px-16 rounded-full text-2xl hover:bg-[#a86a2f] transition shadow-2xl">Jetzt entdecken</a>
+    </div>
+  </section>
+
+  <!-- Divider / Haus -->
+  <section id="haus" class="py-32 bg-white">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-6xl font-bold mb-12">Das Ferienhaus 🏡</h2>
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-779591949780564608/original/3f7d9824-83b0-4060-979a-08a3718ef3e0.jpeg" alt="Cozy holiday home exterior" class="rounded-3xl shadow-2xl w-full h-auto"/>
+        <div class="text-left">
+          <p class="text-2xl leading-relaxed mb-8">Vollständig ausgestattet für 2–6 Personen. 3 Schlafzimmer (flexibel: Dreibett-, Doppel- & Einzelzimmer), 2 Bäder + separates WC, moderne Küche mit Spülmaschine, Backofen & mehr. Gemütliches Wohnzimmer, schnelles WLAN (250 MBit/s), Waschmaschine, Homeoffice-Ecke.</p>
+          <p class="text-xl italic">Familienfreundlich: Babybett, Hochstuhl, Spielplatz in der Nähe.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Divider / Garten -->
+  <section id="garten" class="relative py-32 bg-[#2E4F2E] text-white">
+    <div class="absolute inset-0 opacity-30">
+      <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Green fenced garden with terrace" class="w-full h-full object-cover"/>
+    </div>
+    <div class="relative z-10 max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-6xl font-bold mb-12">Garten & Terrasse 🌳</h2>
+      <p class="text-3xl max-w-4xl mx-auto leading-relaxed">Komplett umzäunt – sicher für Kinder & Hunde. Große Südterrasse mit Sitzmöbeln, Grill & Feuerkorb. Perfekt zum Entspannen, Grillen oder einfach die Natur genießen.</p>
+      <p class="text-2xl mt-10 italic">Haustiere übernachten kostenlos 🐶</p>
+    </div>
+  </section>
+
+  <!-- Divider / Region -->
+  <section id="region" class="py-32 bg-[#F8F5F0]">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-6xl font-bold mb-12">Frau-Holle-Land & Umgebung 🥾</h2>
+      <img src="https://www.deutsche-maerchenstrasse.com/fileadmin/_processed_/c/c/csm_Ausblick_Schwalbenthal-c-Marco_Lenarduzz_3531737743.jpg" alt="Panoramic view of hills and forests" class="rounded-3xl shadow-2xl mx-auto mb-12 w-full max-w-4xl"/>
+      <p class="text-2xl leading-relaxed max-w-4xl mx-auto mb-10">Wanderparadies direkt am Waldrand: Werra-Burgen-Steig, Premiumwege, Hoher Meißner, Monte Kali, Werratalsee, Wartburg, Drachenschlucht, Bergwildpark & mehr. Ideal für Familien, Naturliebhaber & Hundebesitzer.</p>
+      <p class="text-xl">Supermarkt, Bäcker, Restaurants – alles fußläufig in Nentershausen.</p>
+    </div>
+  </section>
+
+  <!-- Buchen Section -->
+  <section id="buchen" class="py-32 bg-[#3D2B1F] text-white">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="text-6xl font-bold mb-16">Jetzt buchen</h2>
+      <p class="text-3xl mb-12">Exklusiv über:</p>
+      <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+        <a href="https://www.booking.com/hotel/de/fuchs-amp-hase.de.html" target="_blank" class="bg-white/10 hover:bg-white/20 backdrop-blur-md p-10 rounded-2xl transition text-2xl font-semibold">Booking.com</a>
+        <a href="https://www.airbnb.de/rooms/967377732357045256" target="_blank" class="bg-white/10 hover:bg-white/20 backdrop-blur-md p-10 rounded-2xl transition text-2xl font-semibold">Airbnb</a>
+        <a href="https://www.fewo-direkt.de/" target="_blank" class="bg-white/10 hover:bg-white/20 backdrop-blur-md p-10 rounded-2xl transition text-2xl font-semibold">FeWo-direkt</a>
+      </div>
+      <p class="mt-16 text-xl">Oder direkt kontaktieren:<br>
+        Shirley-Simona Patan<br>
+        Danziger Str. 22, 36214 Nentershausen<br>
+        Tel: +49 151 41629051<br>
+        E-Mail: fuchs_und_hase_sagen_gute_nacht@yahoo.com
+      </p>
+      <p class="mt-8 text-lg italic">Check-in ab 14:00 Uhr | Check-out bis 11:00 Uhr<br>Ruhe wird großgeschrieben – kein Partyhaus.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#2E4F2E] text-white py-12 text-center">
+    <p class="text-lg">© 2026 Fuchs & Hase – Ferienhaus im Frau-Holle-Land</p>
+    <p class="mt-4">Impressum · Datenschutz</p>
+  </footer>
+
+</body>
+</html>
